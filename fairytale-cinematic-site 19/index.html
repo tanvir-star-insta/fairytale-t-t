@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#050505"><title>Fairytale — Tanvir &amp; Taniya</title>
+<link rel="preload" href="assets/fairytale.mp3" as="audio" type="audio/mpeg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="film" aria-label="A cinematic love story">
+  <div class="grain"></div><div class="vignette"></div>
+  <iframe id="landingArt" class="landing-art" title="Scenic viewpoint ASCII background" aria-hidden="true"></iframe>
+  <section id="opening" class="opening">
+    <div class="opening-copy"><h1>Tanvir <i>&amp;</i> Taniya</h1><p>A little fairytale</p></div>
+    <form id="loginForm" class="login-form" autocomplete="off">
+      <label class="sr-only" for="username">Username</label>
+      <input id="username" name="username" type="text" placeholder="USERNAME" autocomplete="off" spellcheck="false" required>
+      <label class="sr-only" for="password">Password</label>
+      <input id="password" name="password" type="password" placeholder="PASSWORD" autocomplete="new-password" required>
+      <p id="loginError" class="login-error" role="alert" aria-live="polite"></p>
+      <button id="start" class="start" type="submit"><span>UNLOCK THE STORY</span></button>
+    </form>
+  </section>
+  <section id="stage" class="stage" aria-hidden="true">
+    <div id="heartScene" class="heart-scene"><pre>                                                               
+                        *-*+                                   
+                        %%--      *-++    *                    
+                        #+=-   ++*#%% =+ *%*%%    %=%          
+                  * # * %*%-#=+:%#  +*  =  #*  #*              
+              %%   +  %#%#%*#*##   :##+#% %#= +% *#            
+               %#  *-=* %*#%*#+*  %+   # +=#  %#*%             
+          %%%@%*#**%@+-=%#*%%#%**:+:=-=+=-#  #                 
+                     ++*%%=#+=+#+%*%@@%@%#*-+=  ++*#           
+                  # %%#+-++=+-%*@@@%@ %@%@%%@#    %            
+                 =#**@#+*%+*#%@@@@+--*       +++=              
+                =*+==%*=*#+%%@@%#+-:-**===   * % +=            
+               --+**++*-+=-%%@@%=-+==++=--.  *=  @*#%#*        
+            =+*=-*-+*+*#-=#@-#@%=*%---==-=-+ *%  ##*           
+           .-+#+*++++#++%=-.+-##%=%@.:::+*=++-   %% #          
+           --=**+@*#-%#-=---.:-#%%**#*+*+%=-:.                 
+            ++%#%#+%*=---:--...:+#=#*+=-++-=                   
+           #*#*%*+#+=----=+--==-#-*+=-*+*=#--*                 
+             *+#%**==---=+-++=--#*+*#=#=*-++=-                 
+             +%%*+*=*======*-=::-#=*-+**#+---:                 
+              #%#*++++=+=++==-=-*%*+*+*+=++#+-                 
+              #@*+#++====+++==+-=%=*++++=====#                 
+               %**#*++=+++==-+===@##--=-==#*+                  
+                **#*+%%%+===*+###%+%---=++*+                   
+                 +**#++++=+=+#%*%+%+##+*++                     
+                  =#*+++++++%=%##*+%=%**                       
+                   +*%+#**+++-*+#*%*+=+                        
+                    +*##++**%#+*+#%%#                          
+                      **+*+%##%###*                            
+                        +*+%%*#*%                              
+                          **#%                                 
+                                                               
+</pre></div>
+    <div class="frame-wrap" id="frameWrap">
+      <iframe id="sceneFrame" class="scene-frame visible" title="Cinematic ASCII scene" loading="eager" allow="autoplay"></iframe>
+      <iframe id="sceneFrameB" class="scene-frame" title="Preloaded cinematic ASCII scene" loading="eager" aria-hidden="true"></iframe>
+    </div>
+    <div class="lyric-overlay" id="lyricOverlay" aria-live="off">
+      <p id="lyricLine"></p>
+      <span class="lyric-rule"></span>
+    </div>
+    <div class="end-card" id="endCard"><span>AND SO,</span><strong>the fairytale lives on.</strong><small>Tanvir &amp; Taniya</small>
+<button id="rewatch" class="rewatch" type="button">RE-WATCH THE STORY</button></div>
+  </section>
+  <audio id="music" preload="auto" src="assets/fairytale.mp3"></audio>
+</main>
+<script src="film.js"></script>
+</body></html>
